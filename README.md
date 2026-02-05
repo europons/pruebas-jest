@@ -2,6 +2,10 @@
 
 Este proyecto contiene dos ejercicios de pruebas unitarias utilizando Jest.
 
+Despliegue en Vercel: `pruebas-jest.vercel.app`.
+
+Incluye un `index.html` con un formulario para probar la función introduciendo valores (`src/index.html`).
+
 ## 📋 Contenido
 
 1. **Ejercicio isUpperCase** - Función de prueba del tutorial de 4Geeks
